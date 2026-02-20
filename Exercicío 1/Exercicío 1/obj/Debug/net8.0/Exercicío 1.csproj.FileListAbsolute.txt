@@ -1,0 +1,14 @@
+C:\Users\Rafael-PC\OneDrive\Desktop\Visual Studio Robin\Trabalho 1\Exercicío 1\Exercicío 1\obj\Debug\net8.0\Exercicío 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rafael-PC\OneDrive\Desktop\Visual Studio Robin\Trabalho 1\Exercicío 1\Exercicío 1\obj\Debug\net8.0\Exercicío 1.AssemblyInfoInputs.cache
+C:\Users\Rafael-PC\OneDrive\Desktop\Visual Studio Robin\Trabalho 1\Exercicío 1\Exercicío 1\obj\Debug\net8.0\Exercicío 1.AssemblyInfo.cs
+C:\Users\Rafael-PC\OneDrive\Desktop\Visual Studio Robin\Trabalho 1\Exercicío 1\Exercicío 1\obj\Debug\net8.0\Exercicío 1.csproj.CoreCompileInputs.cache
+C:\Users\Rafael-PC\OneDrive\Desktop\Visual Studio Robin\Trabalho 1\Exercicío 1\Exercicío 1\bin\Debug\net8.0\Exercicío 1.exe
+C:\Users\Rafael-PC\OneDrive\Desktop\Visual Studio Robin\Trabalho 1\Exercicío 1\Exercicío 1\bin\Debug\net8.0\Exercicío 1.deps.json
+C:\Users\Rafael-PC\OneDrive\Desktop\Visual Studio Robin\Trabalho 1\Exercicío 1\Exercicío 1\bin\Debug\net8.0\Exercicío 1.runtimeconfig.json
+C:\Users\Rafael-PC\OneDrive\Desktop\Visual Studio Robin\Trabalho 1\Exercicío 1\Exercicío 1\bin\Debug\net8.0\Exercicío 1.dll
+C:\Users\Rafael-PC\OneDrive\Desktop\Visual Studio Robin\Trabalho 1\Exercicío 1\Exercicío 1\bin\Debug\net8.0\Exercicío 1.pdb
+C:\Users\Rafael-PC\OneDrive\Desktop\Visual Studio Robin\Trabalho 1\Exercicío 1\Exercicío 1\obj\Debug\net8.0\Exercicío 1.dll
+C:\Users\Rafael-PC\OneDrive\Desktop\Visual Studio Robin\Trabalho 1\Exercicío 1\Exercicío 1\obj\Debug\net8.0\refint\Exercicío 1.dll
+C:\Users\Rafael-PC\OneDrive\Desktop\Visual Studio Robin\Trabalho 1\Exercicío 1\Exercicío 1\obj\Debug\net8.0\Exercicío 1.pdb
+C:\Users\Rafael-PC\OneDrive\Desktop\Visual Studio Robin\Trabalho 1\Exercicío 1\Exercicío 1\obj\Debug\net8.0\Exercicío 1.genruntimeconfig.cache
+C:\Users\Rafael-PC\OneDrive\Desktop\Visual Studio Robin\Trabalho 1\Exercicío 1\Exercicío 1\obj\Debug\net8.0\ref\Exercicío 1.dll
